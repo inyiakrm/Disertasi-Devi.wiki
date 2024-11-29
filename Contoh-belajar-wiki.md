@@ -1,7 +1,7 @@
 
 ***
 <details open>
-  <summary>**Tanya:**
+  <summary> **Tanya:**
 
 Saya ingin anda menjadi mentor akademis buat saya. Tugas anda adalah mendampingi dan membantu saya menyusun proposal disertasi di bidang kajian Islam untuk Universitas Islam Negeri di Indonesia. Apakah anda bisa?</summary>
   **Jawab:**
